@@ -1,0 +1,151 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+
+# =========================
+# Dependencies
+# =========================
+**/node_modules/
+**/bower_components/
+**/jspm_packages/
+**/__pypackages__/
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+# =========================
+# Build outputs
+# =========================
+**/.next/
+**/out/
+**/dist/
+**/build/
+**/.nuxt/
+**/.svelte-kit/
+**/.docusaurus/
+**/.serverless/
+**/.webpack/
+**/.cache/
+**/.parcel-cache/
+**/.temp/
+**/target/
+**/coverage/
+**/.nyc_output/
+
+# =========================
+# Python
+# =========================
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/*.so
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.tox/
+**/.nox/
+**/.pyre/
+**/.pytype/
+**/.hypothesis/
+**/.ipynb_checkpoints/
+
+# =========================
+# PHPUnit
+# =========================
+**/.phpunit.result.cache
+**/.phpunit.cache
+
+# =========================
+# Environment files
+# =========================
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.sample
+
+# =========================
+# Logs
+# =========================
+**/*.log
+**/logs/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/.pnpm-debug.log*
+
+# =========================
+# Runtime files
+# =========================
+**/*.pid
+**/*.pid.lock
+**/*.seed
+
+# =========================
+# Cache files
+# =========================
+**/.eslintcache
+**/.stylelintcache
+**/.npm/
+**/.yarn/
+**/.pnp*
+**/.rpt2_cache/
+**/.rts2_cache_*/
+**/.fusebox/
+**/.dynamodb/
+
+# =========================
+# Test & Coverage
+# =========================
+**/.coverage
+**/.coverage.*
+**/coverage.xml
+**/htmlcov/
+**/nosetests.xml
+
+# =========================
+# IDEs
+# =========================
+**/.idea/
+**/.vscode/
+**/.vscode-test/
+**/*.sublime-*
+
+# =========================
+# OS Files
+# =========================
+**/.DS_Store
+**/Thumbs.db
+**/Desktop.ini
+
+# =========================
+# Next.js / TypeScript
+# =========================
+**/*.tsbuildinfo
+**/next-env.d.ts
+
+# =========================
+# Archives
+# =========================
+**/*.zip
+**/*.tar
+**/*.tar.gz
+**/*.rar
+**/*.7z
+
+# =========================
+# Secrets / Keys
+# =========================
+**/*.pem
+**/*.key
+**/*.crt
+
+# =========================
+# Misc
+# =========================
+**/*.tgz
+**/*.backup.*
+**/*.back.*
+
+
+# Ignore the agent configuration file
+agent_config.yaml

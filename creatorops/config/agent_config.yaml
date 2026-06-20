@@ -1,0 +1,40 @@
+# CreatorOps Band Agent Configuration
+
+# Default settings applied across all agents
+defaults:
+  model: "meta-llama/Meta-Llama-3.1-8B-Instruct"
+  temperature: 0.7
+  max_tokens: 2048
+  platform: "Featherless AI"
+
+# Band SDK registration profiles for each agent
+agents:
+  trend_agent:
+    agent_id: "trend-agent-uuid"
+    name: "TrendAgent"
+    role: "trend-researcher"
+    prompt_file: "shared/prompts/trend.txt"
+
+  competitor_agent:
+    agent_id: "competitor-agent-uuid"
+    name: "CompetitorAgent"
+    role: "competitor-intelligence"
+    prompt_file: "shared/prompts/competitor.txt"
+
+  strategist_agent:
+    agent_id: "strategist-agent-uuid"
+    name: "StrategistAgent"
+    role: "content-strategist"
+    prompt_file: "shared/prompts/strategist.txt"
+
+  copywriter_agent:
+    agent_id: "copywriter-agent-uuid"
+    name: "CopywriterAgent"
+    role: "creative-writer"
+    prompt_file: "shared/prompts/copywriter.txt"
+
+  review_agent:
+    agent_id: "review-agent-uuid"
+    name: "ReviewAgent"
+    role: "quality-assurance"
+    prompt_file: "shared/prompts/review.txt"
